@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Memory Sync</title>
+<style>
+:root{color-scheme:light dark;--fg:#131a2e;--mut:#55607a;--bg:#fff;--line:#dfe4f1;--acc:#2b4fd8}
+@media (prefers-color-scheme:dark){:root{--fg:#e8ebf5;--mut:#a3adc4;--bg:#12151d;--line:#2a3042;--acc:#8fa6ff}}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+main{max-width:760px;margin:0 auto;padding:32px 20px 64px}
+nav{font-size:14px;margin-bottom:28px;color:var(--mut)}nav a{margin-right:16px}
+a{color:var(--acc)}h1{font-size:30px;line-height:1.2;margin:0 0 12px}h2{font-size:20px;margin:34px 0 8px}
+p,li{color:var(--fg)}em{color:var(--mut)}code{font-size:.92em;background:rgba(127,127,127,.14);padding:1px 5px;border-radius:4px}
+table{border-collapse:collapse;width:100%;font-size:14.5px;margin:12px 0;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}th{background:rgba(127,127,127,.08)}
+.hero{display:flex;gap:18px;align-items:center;margin-bottom:8px}.hero img{width:72px;height:72px}
+</style>
+</head>
+<body><main>
+<nav><a href="index.html">AI Memory Sync</a><a href="privacy.html">Privacy policy</a><a href="privacy-hu.html">Adatvédelmi nyilatkozat (magyar)</a></nav>
+<div class="hero"><img src="icon.png" alt=""><div><h1>AI Memory Sync</h1><p><em>Memory and archive for Gemini chats: summarize, load into a new chat, archive (MD, HTML, PDF), back up and sync via Google Drive.</em></p></div></div>
+<p>Long Gemini conversations get slow and lose context. AI Memory Sync keeps the essence of a chat as a reusable memory and lets you continue in a fresh chat without starting over.</p>
+<h2>What it does</h2>
+<ul><li>Memory: asks Gemini for a structured summary when a chat gets long, shows it for your approval, and saves it. &quot;Update&quot; mode only processes what changed since the last memory and asks you when something contradicts it.</li><li>Continue anywhere: loads the saved memory into a new chat with one click or shortcut.</li><li>Very long chats: splits them into parts, summarizes each and merges the results – resumable.</li><li>Archive: saves the full conversation as Markdown, JSON, HTML with embedded images, or PDF.</li><li>Quote-and-comment: select parts of an answer, add short comments, and paste them back as one compact reply.</li><li>Memory history: keeps earlier versions, compare and restore.</li><li>Other AI sites (optional, off by default): the same memory and archive also work on ChatGPT, Claude, Google AI Studio, Perplexity and Microsoft Copilot. Each site is enabled separately and asks for its own permission.</li><li>API mode (optional): summarize long chats directly through your own Gemini, OpenAI or Anthropic API key instead of typing into the chat – with parallel parts, cost estimate and optional redaction of e-mails, keys, IBANs, card and phone numbers before anything is sent.</li><li>Command line (optional, separate download): the same memories from the terminal, no dependencies.</li><li>Google Drive (optional): backups, archive files and sync between computers and browsers, in a folder in your own Drive. Uses the drive.file permission – the extension can only see files it created.</li></ul>
+<h2>Privacy</h2>
+<p>No server, no account, no analytics, no tracking. Everything stays in your browser unless you connect your own Google Drive or – only if you choose API mode – send a chat to the AI provider whose key you entered. Privacy policy: <a href="https://elzett.github.io/ai-memory-sync-site/privacy.html">https://elzett.github.io/ai-memory-sync-site/privacy.html</a></p>
+<p>Works in Chrome, Edge, Brave, Opera, Vivaldi and Firefox. Interface in English and Hungarian.</p>
+<p>Not affiliated with or endorsed by Google, OpenAI, Anthropic, Perplexity or Microsoft. Product names are trademarks of their owners and are used only to describe compatibility.</p>
+<h2>Contact</h2>
+<p>TongDevs · <a href="mailto:tongdevs@exion.hu">tongdevs@exion.hu</a></p>
+</main></body></html>
