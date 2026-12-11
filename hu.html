@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Memory Sync – memória és archívum az AI-chatjeidhez</title>
+<meta name="description" content="A hosszú Gemini-beszélgetések lényege újra felhasználható memóriaként, folytatás új chatben, archiválás és szinkron a saját Google Drive-odon.">
+<link rel="canonical" href="https://elzett.github.io/ai-memory-sync-site/hu.html">
+<link rel="alternate" hreflang="en" href="https://elzett.github.io/ai-memory-sync-site/"><link rel="alternate" hreflang="hu" href="https://elzett.github.io/ai-memory-sync-site/hu.html">
+<meta property="og:title" content="AI Memory Sync"><meta property="og:description" content="A hosszú Gemini-beszélgetések lényege újra felhasználható memóriaként, folytatás új chatben, archiválás és szinkron a saját Google Drive-odon."><meta property="og:image" content="https://elzett.github.io/ai-memory-sync-site/img/promo-marquee-1400x560.png">
+<link rel="icon" href="icon.png">
+<style>
+:root{color-scheme:light dark;--fg:#131a2e;--mut:#55607a;--bg:#fff;--card:#f6f8fd;--line:#dfe4f1;--acc:#2b4fd8;--acc2:#1d3bb0;--gold:#e0a800}
+@media (prefers-color-scheme:dark){:root{--fg:#e8ebf5;--mut:#a3adc4;--bg:#10131a;--card:#171c27;--line:#2a3042;--acc:#8fa6ff;--acc2:#b3c2ff}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--acc)}.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{display:flex;align-items:center;justify-content:space-between;padding:18px 0}header .brand{display:flex;gap:10px;align-items:center;font-weight:700;text-decoration:none;color:var(--fg)}header img{width:32px;height:32px}
+header nav a{margin-left:18px;font-size:15px;text-decoration:none}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:36px;align-items:center;padding:30px 0 20px}
+.hero h1{font-size:42px;line-height:1.1;margin:0 0 14px}.hero p{font-size:18px;color:var(--mut);margin:0 0 20px}
+.hero img.shot{width:100%;border-radius:12px;border:1px solid var(--line);box-shadow:0 12px 40px rgba(20,30,80,.15)}
+.btn{display:inline-block;padding:12px 20px;border-radius:10px;background:var(--acc);color:#fff;text-decoration:none;font-weight:600;border:0}
+.btn:hover{filter:brightness(1.08)}.btn.ghost{background:transparent;color:var(--acc);border:1px solid var(--acc)}
+.small{font-size:14px;color:var(--mut)}
+.promo{margin:22px 0;padding:14px 18px;border-radius:12px;border:1px solid var(--gold);background:rgba(255,193,7,.14);display:flex;gap:14px;flex-wrap:wrap;align-items:center;justify-content:space-between;font-weight:500}
+section{padding:34px 0}section h2{font-size:28px;margin:0 0 8px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}.card h3{margin:6px 0 6px;font-size:17px}.card p{margin:0;font-size:14.5px;color:var(--mut)}
+.plans{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}.plan{border:1px solid var(--line);border-radius:14px;padding:22px;background:var(--card)}
+.plan.pro{border:2px solid var(--acc)}.price{font-size:34px;font-weight:700}.plan ul{padding-left:0;list-style:none}.plan li{padding:4px 0}.plan li.no{color:var(--mut);text-decoration:line-through}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}.shots img{width:100%;border-radius:10px;border:1px solid var(--line)}
+details{border-bottom:1px solid var(--line);padding:12px 0}summary{cursor:pointer;font-weight:600}
+footer{border-top:1px solid var(--line);margin-top:30px;padding:24px 0 40px;font-size:14px;color:var(--mut)}footer a{margin-right:14px}
+@media (max-width:820px){.hero,.plans,.shots{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}.hero h1{font-size:32px}}
+@media (max-width:520px){.grid{grid-template-columns:1fr}header nav a{margin-left:10px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><a class="brand" href="hu.html"><img src="icon.png" alt="">AI Memory Sync</a><nav><a href="#pricing">Csomagok</a><a href="privacy-hu.html">Adatvédelmi nyilatkozat</a><a href="index.html">English</a></nav></header>
+<div class="hero"><div><h1>Memória és archívum az AI-chatjeidhez</h1><p>A hosszú Gemini-beszélgetések lelassulnak, és elvész a kontextus. Az AI Memory Sync a chat lényegét újra felhasználható memóriaként megőrzi, így új chatben folytathatod, elölről kezdés nélkül.</p>
+<a class="btn" href="#pricing">Csomagok</a> <a class="btn ghost" href="#install">Telepítés</a>
+<p class="small" style="margin-top:12px">Telepítéskor 30 napos ingyenes Pro-próba – kártya és fiók nélkül.</p></div>
+<img class="shot" src="img/screenshot-1.hu.png" alt="AI Memory Sync"></div>
+<div class="promo" data-until="2027-03-31"><span>🎉 Induló akció: a <b>LAUNCH</b> kóddal az éves Pro első éve <b>€19.99</b> (€29.99 helyett). 2027. március 31-ig, az első 100 vásárlónak.</span><a class="btn" href="https://buy.polar.sh/polar_cl_tSNnAFaNxLNHk54xAkjP2qL4DsLp1MCUz07lv0GrCbZ?discount_code=LAUNCH" rel="noopener">Éves Pro €19.99-ért</a></div>
+<section id="features"><h2>Mit tud</h2><div class="grid"><div class="card"><div>🧠</div><h3>Memória</h3><p>Ha a chat hosszú, strukturált összefoglalót kér, megmutatja jóváhagyásra, és elmenti. A „Frissítés” csak a változást dolgozza fel.</p></div><div class="card"><div>↪️</div><h3>Folytatás bárhol</h3><p>A mentett memória egy kattintással vagy gyorsbillentyűvel betölthető egy új chatbe.</p></div><div class="card"><div>📚</div><h3>Nagyon hosszú chatek</h3><p>Részekre bontja, részenként összefoglalja és összefésüli – megszakítás után folytatható.</p></div><div class="card"><div>🗂️</div><h3>Archiválás</h3><p>A teljes beszélgetés Markdown, JSON, képes HTML vagy PDF formában.</p></div><div class="card"><div>☁️</div><h3>Google Drive-szinkron</h3><p>Mentés és szinkron gépek és böngészők között, a saját Drive-od egy mappájában (drive.file: csak a saját fájljait látja).</p></div><div class="card"><div>🌐</div><h3>Más AI-oldalak</h3><p>Ugyanez a memória és archívum ChatGPT-n, Claude-on, AI Studióban, Perplexityn és Copilotban – oldalanként külön bekapcsolva.</p></div><div class="card"><div>⚡</div><h3>API és helyi AI</h3><p>Összefoglalás közvetlenül a saját Gemini-, OpenAI- vagy Anthropic-kulcsoddal, vagy helyi modellel – költségbecsléssel, kitakarással.</p></div><div class="card"><div>🔒</div><h3>Adatvédelem</h3><p>Nincs szerver, nincs fiók, nincs követés. Minden a böngésződben marad, hacsak nem kapcsolod be a saját Drive-odat vagy API-kulcsodat.</p></div></div>
+<div class="shots"><img src="img/screenshot-2.hu.png" alt="" loading="lazy"><img src="img/screenshot-3.hu.png" alt="" loading="lazy"></div></section>
+<section id="pricing"><h2>Ingyenes és Pro</h2><p class="small">Minden új telepítés 30 napos Pro-próbával indul. A végén semmi nem törlődik, az ingyenes funkciók tovább működnek.</p>
+<div class="plans"><div class="plan"><h3>Ingyenes</h3><div class="price">0 €</div><div class="small">időkorlát nélkül</div><ul><li class="">✓ Memória, frissítés, sablonok, Kontextus-építő a Geminin</li><li class="">✓ Archiválás (Markdown, HTML, PDF, JSON), mentés fájlba</li><li class="no">– Google Drive-mentés és szinkron gépek között</li><li class="no">– ChatGPT, Claude, AI Studio, Perplexity, Copilot</li><li class="no">– Összefoglalás saját API-kulccsal vagy helyi AI-val</li></ul></div>
+<div class="plan pro"><h3>Pro</h3><div class="price">€3.99 <span class="small">havonta</span></div><div class="small">vagy <b>€29.99</b> évente</div><ul><li>✓ Memória, frissítés, sablonok, Kontextus-építő a Geminin</li><li>✓ Archiválás (Markdown, HTML, PDF, JSON), mentés fájlba</li><li>✓ Google Drive-mentés és szinkron gépek között</li><li>✓ ChatGPT, Claude, AI Studio, Perplexity, Copilot</li><li>✓ Összefoglalás saját API-kulccsal vagy helyi AI-val</li></ul>
+<a class="btn" href="https://buy.polar.sh/polar_cl_tSNnAFaNxLNHk54xAkjP2qL4DsLp1MCUz07lv0GrCbZ" rel="noopener">Pro vásárlása</a> <a class="btn ghost" href="https://polar.sh/exion/portal" rel="noopener">Előfizetés kezelése</a>
+<p class="small">Biztonságos fizetés a Polaron keresztül (merchant of record). Az EU-s árak az áfát tartalmazzák. Egy licenc legfeljebb 3 böngészőben. 14 napos visszatérítés.</p></div></div></section>
+<section id="install"><h2>Telepítés</h2><p>Hamarosan a Chrome Web Store-ban, a Microsoft Edge bővítményei között és a Firefox kiegészítői között. Működik Chrome-ban, Edge-ben, Brave-ben, Operában, Vivaldiban és Firefoxban; a felület magyar és angol.</p><p class="small">Már vásároltál? Nyisd meg a bővítményt → Beállítások → <b>Pro és licenc</b>, és illeszd be az e-mailben kapott kulcsot.</p></section>
+<section id="faq"><h2>Kérdések</h2><details><summary>Kell fiók?</summary><p>Nem. A bővítmény regisztráció nélkül működik; vásárláskor csak egy licenckulcsot kapsz e-mailben.</p></details><details><summary>Mi történik a próba végén?</summary><p>Semmi nem törlődik. A Pro funkciók szünetelnek, a memóriák, archívumok és a Drive-mentések megmaradnak, a Drive-ról visszaállítani továbbra is lehet.</p></details><details><summary>Hol vannak az adataim?</summary><p>A böngésződben. Ha bekapcsolod: a saját Google Drive-odon, vagy annál az AI-szolgáltatónál, akinek a kulcsát megadtad. Részletek az adatvédelmi nyilatkozatban.</p></details></section>
+<footer><a href="privacy-hu.html">Adatvédelmi nyilatkozat</a><a href="terms-hu.html">ÁSZF</a><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a><a href="mailto:tongdevs@exion.hu">tongdevs@exion.hu</a><p>© 2026 TongDevs (Exion Kft.) · Nem a Google, az OpenAI, az Anthropic, a Perplexity vagy a Microsoft terméke, és egyikük sem támogatja. A terméknevek tulajdonosaik védjegyei, itt csak a kompatibilitás leírására szerepelnek.</p></footer>
+</div>
+<script>(function(){var p=document.querySelector('.promo[data-until]');if(!p)return;var d=p.getAttribute('data-until').split('-');if(Date.now()>=new Date(+d[0],+d[1]-1,+d[2]+1).getTime())p.remove();})();</script>
+</body></html>

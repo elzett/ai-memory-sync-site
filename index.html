@@ -3,30 +3,56 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AI Memory Sync</title>
+<title>AI Memory Sync – memory and archive for your AI chats</title>
+<meta name="description" content="Keep the essence of long Gemini chats as a reusable memory, continue in a fresh chat, archive conversations and sync via your own Google Drive.">
+<link rel="canonical" href="https://elzett.github.io/ai-memory-sync-site/">
+<link rel="alternate" hreflang="en" href="https://elzett.github.io/ai-memory-sync-site/"><link rel="alternate" hreflang="hu" href="https://elzett.github.io/ai-memory-sync-site/hu.html">
+<meta property="og:title" content="AI Memory Sync"><meta property="og:description" content="Keep the essence of long Gemini chats as a reusable memory, continue in a fresh chat, archive conversations and sync via your own Google Drive."><meta property="og:image" content="https://elzett.github.io/ai-memory-sync-site/img/promo-marquee-1400x560.png">
+<link rel="icon" href="icon.png">
 <style>
-:root{color-scheme:light dark;--fg:#131a2e;--mut:#55607a;--bg:#fff;--line:#dfe4f1;--acc:#2b4fd8}
-@media (prefers-color-scheme:dark){:root{--fg:#e8ebf5;--mut:#a3adc4;--bg:#12151d;--line:#2a3042;--acc:#8fa6ff}}
-body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
-main{max-width:760px;margin:0 auto;padding:32px 20px 64px}
-nav{font-size:14px;margin-bottom:28px;color:var(--mut)}nav a{margin-right:16px}
-a{color:var(--acc)}h1{font-size:30px;line-height:1.2;margin:0 0 12px}h2{font-size:20px;margin:34px 0 8px}
-p,li{color:var(--fg)}em{color:var(--mut)}code{font-size:.92em;background:rgba(127,127,127,.14);padding:1px 5px;border-radius:4px}
-table{border-collapse:collapse;width:100%;font-size:14.5px;margin:12px 0;display:block;overflow-x:auto}
-th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}th{background:rgba(127,127,127,.08)}
-.hero{display:flex;gap:18px;align-items:center;margin-bottom:8px}.hero img{width:72px;height:72px}
+:root{color-scheme:light dark;--fg:#131a2e;--mut:#55607a;--bg:#fff;--card:#f6f8fd;--line:#dfe4f1;--acc:#2b4fd8;--acc2:#1d3bb0;--gold:#e0a800}
+@media (prefers-color-scheme:dark){:root{--fg:#e8ebf5;--mut:#a3adc4;--bg:#10131a;--card:#171c27;--line:#2a3042;--acc:#8fa6ff;--acc2:#b3c2ff}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--acc)}.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{display:flex;align-items:center;justify-content:space-between;padding:18px 0}header .brand{display:flex;gap:10px;align-items:center;font-weight:700;text-decoration:none;color:var(--fg)}header img{width:32px;height:32px}
+header nav a{margin-left:18px;font-size:15px;text-decoration:none}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:36px;align-items:center;padding:30px 0 20px}
+.hero h1{font-size:42px;line-height:1.1;margin:0 0 14px}.hero p{font-size:18px;color:var(--mut);margin:0 0 20px}
+.hero img.shot{width:100%;border-radius:12px;border:1px solid var(--line);box-shadow:0 12px 40px rgba(20,30,80,.15)}
+.btn{display:inline-block;padding:12px 20px;border-radius:10px;background:var(--acc);color:#fff;text-decoration:none;font-weight:600;border:0}
+.btn:hover{filter:brightness(1.08)}.btn.ghost{background:transparent;color:var(--acc);border:1px solid var(--acc)}
+.small{font-size:14px;color:var(--mut)}
+.promo{margin:22px 0;padding:14px 18px;border-radius:12px;border:1px solid var(--gold);background:rgba(255,193,7,.14);display:flex;gap:14px;flex-wrap:wrap;align-items:center;justify-content:space-between;font-weight:500}
+section{padding:34px 0}section h2{font-size:28px;margin:0 0 8px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}.card h3{margin:6px 0 6px;font-size:17px}.card p{margin:0;font-size:14.5px;color:var(--mut)}
+.plans{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}.plan{border:1px solid var(--line);border-radius:14px;padding:22px;background:var(--card)}
+.plan.pro{border:2px solid var(--acc)}.price{font-size:34px;font-weight:700}.plan ul{padding-left:0;list-style:none}.plan li{padding:4px 0}.plan li.no{color:var(--mut);text-decoration:line-through}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}.shots img{width:100%;border-radius:10px;border:1px solid var(--line)}
+details{border-bottom:1px solid var(--line);padding:12px 0}summary{cursor:pointer;font-weight:600}
+footer{border-top:1px solid var(--line);margin-top:30px;padding:24px 0 40px;font-size:14px;color:var(--mut)}footer a{margin-right:14px}
+@media (max-width:820px){.hero,.plans,.shots{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}.hero h1{font-size:32px}}
+@media (max-width:520px){.grid{grid-template-columns:1fr}header nav a{margin-left:10px}}
 </style>
 </head>
-<body><main>
-<nav><a href="index.html">AI Memory Sync</a><a href="privacy.html">Privacy policy</a><a href="privacy-hu.html">Adatvédelmi nyilatkozat (magyar)</a></nav>
-<div class="hero"><img src="icon.png" alt=""><div><h1>AI Memory Sync</h1><p><em>Memory and archive for Gemini chats: summarize, load into a new chat, archive (MD, HTML, PDF), back up and sync via Google Drive.</em></p></div></div>
-<p>Long Gemini conversations get slow and lose context. AI Memory Sync keeps the essence of a chat as a reusable memory and lets you continue in a fresh chat without starting over.</p>
-<h2>What it does</h2>
-<ul><li>Memory: asks Gemini for a structured summary when a chat gets long, shows it for your approval, and saves it. &quot;Update&quot; mode only processes what changed since the last memory and asks you when something contradicts it.</li><li>Continue anywhere: loads the saved memory into a new chat with one click or shortcut.</li><li>Very long chats: splits them into parts, summarizes each and merges the results – resumable.</li><li>Archive: saves the full conversation as Markdown, JSON, HTML with embedded images, or PDF.</li><li>Quote-and-comment: select parts of an answer, add short comments, and paste them back as one compact reply.</li><li>Memory history: keeps earlier versions, compare and restore.</li><li>Other AI sites (optional, off by default): the same memory and archive also work on ChatGPT, Claude, Google AI Studio, Perplexity and Microsoft Copilot. Each site is enabled separately and asks for its own permission.</li><li>API mode (optional): summarize long chats directly through your own Gemini, OpenAI or Anthropic API key instead of typing into the chat – with parallel parts, cost estimate and optional redaction of e-mails, keys, IBANs, card and phone numbers before anything is sent.</li><li>Command line (optional, separate download): the same memories from the terminal, no dependencies.</li><li>Google Drive (optional): backups, archive files and sync between computers and browsers, in a folder in your own Drive. Uses the drive.file permission – the extension can only see files it created.</li></ul>
-<h2>Privacy</h2>
-<p>No server, no account, no analytics, no tracking. Everything stays in your browser unless you connect your own Google Drive or – only if you choose API mode – send a chat to the AI provider whose key you entered. Privacy policy: <a href="https://elzett.github.io/ai-memory-sync-site/privacy.html">https://elzett.github.io/ai-memory-sync-site/privacy.html</a></p>
-<p>Works in Chrome, Edge, Brave, Opera, Vivaldi and Firefox. Interface in English and Hungarian.</p>
-<p>Not affiliated with or endorsed by Google, OpenAI, Anthropic, Perplexity or Microsoft. Product names are trademarks of their owners and are used only to describe compatibility.</p>
-<h2>Contact</h2>
-<p>TongDevs · <a href="mailto:tongdevs@exion.hu">tongdevs@exion.hu</a></p>
-</main></body></html>
+<body>
+<div class="wrap">
+<header><a class="brand" href="index.html"><img src="icon.png" alt="">AI Memory Sync</a><nav><a href="#pricing">See plans</a><a href="privacy.html">Privacy policy</a><a href="hu.html">Magyarul</a></nav></header>
+<div class="hero"><div><h1>Memory and archive for your AI chats</h1><p>Long Gemini conversations get slow and lose context. AI Memory Sync keeps the essence of a chat as a reusable memory, so you can continue in a fresh chat without starting over.</p>
+<a class="btn" href="#pricing">See plans</a> <a class="btn ghost" href="#install">Install</a>
+<p class="small" style="margin-top:12px">Free 30-day Pro trial when you install – no card, no account.</p></div>
+<img class="shot" src="img/screenshot-1.en.png" alt="AI Memory Sync"></div>
+<div class="promo" data-until="2027-03-31"><span>🎉 Launch offer: the first year of yearly Pro is <b>€19.99</b> instead of €29.99 with code <b>LAUNCH</b>. Until 31 March 2027, first 100 customers.</span><a class="btn" href="https://buy.polar.sh/polar_cl_tSNnAFaNxLNHk54xAkjP2qL4DsLp1MCUz07lv0GrCbZ?discount_code=LAUNCH" rel="noopener">Get yearly Pro for €19.99</a></div>
+<section id="features"><h2>What it does</h2><div class="grid"><div class="card"><div>🧠</div><h3>Memory</h3><p>When a chat gets long, it asks for a structured summary, shows it for your approval and saves it. “Update” only processes what changed.</p></div><div class="card"><div>↪️</div><h3>Continue anywhere</h3><p>Load the saved memory into a new chat with one click or a shortcut.</p></div><div class="card"><div>📚</div><h3>Very long chats</h3><p>Splits them into parts, summarizes each and merges the results – resumable.</p></div><div class="card"><div>🗂️</div><h3>Archive</h3><p>Save the full conversation as Markdown, JSON, HTML with images, or PDF.</p></div><div class="card"><div>☁️</div><h3>Google Drive sync</h3><p>Backups and sync between computers and browsers, in a folder of your own Drive (drive.file: it only sees files it created).</p></div><div class="card"><div>🌐</div><h3>Other AI sites</h3><p>The same memory and archive on ChatGPT, Claude, Google AI Studio, Perplexity and Microsoft Copilot – each enabled separately.</p></div><div class="card"><div>⚡</div><h3>API and local AI</h3><p>Summarize directly with your own Gemini, OpenAI or Anthropic key, or a local model – with cost estimate and optional redaction.</p></div><div class="card"><div>🔒</div><h3>Private by design</h3><p>No server, no account, no analytics. Everything stays in your browser unless you connect your own Drive or API key.</p></div></div>
+<div class="shots"><img src="img/screenshot-2.en.png" alt="" loading="lazy"><img src="img/screenshot-3.en.png" alt="" loading="lazy"></div></section>
+<section id="pricing"><h2>Free and Pro</h2><p class="small">Every new install starts with a 30-day Pro trial. When it ends, nothing is deleted – the free features keep working.</p>
+<div class="plans"><div class="plan"><h3>Free</h3><div class="price">€0</div><div class="small">forever</div><ul><li class="">✓ Memory, update, templates, Context builder on Gemini</li><li class="">✓ Archive (Markdown, HTML, PDF, JSON), backup to file</li><li class="no">– Google Drive backup and sync between devices</li><li class="no">– ChatGPT, Claude, AI Studio, Perplexity, Copilot</li><li class="no">– Summaries via your own API key or local AI</li></ul></div>
+<div class="plan pro"><h3>Pro</h3><div class="price">€3.99 <span class="small">per month</span></div><div class="small">or <b>€29.99</b> per year</div><ul><li>✓ Memory, update, templates, Context builder on Gemini</li><li>✓ Archive (Markdown, HTML, PDF, JSON), backup to file</li><li>✓ Google Drive backup and sync between devices</li><li>✓ ChatGPT, Claude, AI Studio, Perplexity, Copilot</li><li>✓ Summaries via your own API key or local AI</li></ul>
+<a class="btn" href="https://buy.polar.sh/polar_cl_tSNnAFaNxLNHk54xAkjP2qL4DsLp1MCUz07lv0GrCbZ" rel="noopener">Buy Pro</a> <a class="btn ghost" href="https://polar.sh/exion/portal" rel="noopener">Manage subscription</a>
+<p class="small">Secure checkout by Polar (merchant of record). EU prices include VAT. One license works in up to 3 browsers. 14-day refund.</p></div></div></section>
+<section id="install"><h2>Install</h2><p>Coming soon to the Chrome Web Store, Microsoft Edge Add-ons and Firefox Add-ons. Works in Chrome, Edge, Brave, Opera, Vivaldi and Firefox; interface in English and Hungarian.</p><p class="small">Already bought? Open the extension → Settings → <b>Pro and license</b> and paste the key from your e-mail.</p></section>
+<section id="faq"><h2>Questions</h2><details><summary>Do I need an account?</summary><p>No. The extension works without registration. A purchase only gives you a license key by e-mail.</p></details><details><summary>What happens when the trial ends?</summary><p>Nothing is deleted. Pro features pause; memories, archives and your Drive backups stay, and you can still restore from Drive.</p></details><details><summary>Where is my data?</summary><p>In your browser. Optionally in your own Google Drive, or sent to the AI provider whose key you entered – only when you choose to. Details in the privacy policy.</p></details></section>
+<footer><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a><a href="privacy-hu.html">Adatvédelmi nyilatkozat</a><a href="terms-hu.html">ÁSZF</a><a href="mailto:tongdevs@exion.hu">tongdevs@exion.hu</a><p>© 2026 TongDevs (Exion Kft.) · Not affiliated with or endorsed by Google, OpenAI, Anthropic, Perplexity or Microsoft. Product names are trademarks of their owners and are used only to describe compatibility.</p></footer>
+</div>
+<script>(function(){var p=document.querySelector('.promo[data-until]');if(!p)return;var d=p.getAttribute('data-until').split('-');if(Date.now()>=new Date(+d[0],+d[1]-1,+d[2]+1).getTime())p.remove();})();</script>
+</body></html>
